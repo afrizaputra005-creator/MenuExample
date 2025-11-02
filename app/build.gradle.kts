@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "taufikakmal.polbeng.ac.id.menuexample"
+    namespace = "afrizaputra.polbeng.ac.id.menuexample"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "taufikakmal.polbeng.ac.id.menuexample"
+        applicationId = "afrizaputra.polbeng.ac.id.menuexample"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
